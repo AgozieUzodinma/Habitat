@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Real estate designed around the way you live | Habitat (demo concept)</title>
+    <meta
+      name="description"
+      content="Home page of a demo real estate website with sample developments, listings and an inspection enquiry flow. Demo concept by Em &amp; A Studios — sample property listings, not for sale."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#eff4f9" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside class="demo-bar" aria-label="Demo notice">Demo concept by Em &amp; A Studios — sample property listings, not for sale</aside>
+    <header class="site-head" data-head>
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="Habitat, home">Habitat</a
+        ><button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>
+          <span data-menu-label>Menu</span>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <ul>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="listings.html">Listings</a></li>
+            <li><a href="buying-guide.html">Buying guide</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn small" href="book-an-inspection.html">Book an inspection</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="wrap">
+          <h1><span>Real estate</span> <span>designed around</span> <span>the way you live.</span></h1>
+          <div class="hero-media">
+            <div class="hero-photo">
+              <img
+                src="hero-house.webp"
+                alt="Large two-storey luxury house in pale stone and timber, seen in full across its lawn and paved path"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+                width="2800"
+                height="1869"
+              />
+              <div class="panes" aria-hidden="true">
+                <i style="--d: 0ms"></i><i style="--d: 70ms"></i><i style="--d: 140ms"></i><i style="--d: 210ms"></i
+                ><i style="--d: 90ms"></i><i style="--d: 160ms"></i><i style="--d: 230ms"></i><i style="--d: 300ms"></i
+                ><i style="--d: 180ms"></i><i style="--d: 250ms"></i><i style="--d: 320ms"></i><i style="--d: 390ms"></i
+                ><i style="--d: 270ms"></i><i style="--d: 340ms"></i><i style="--d: 410ms"></i><i style="--d: 480ms"></i
+                ><i style="--d: 360ms"></i><i style="--d: 430ms"></i><i style="--d: 500ms"></i><i style="--d: 570ms"></i
+                ><i style="--d: 450ms"></i><i style="--d: 520ms"></i><i style="--d: 590ms"></i><i style="--d: 660ms"></i>
+              </div>
+            </div>
+            <div class="hero-family">
+              <img
+                src="hero-family.webp"
+                alt="Smiling Black family of four walking hand in hand in bright patterned clothes"
+                loading="eager"
+                decoding="async"
+                width="2000"
+                height="1333"
+              />
+            </div>
+          </div>
+          <div class="hero-copy">
+            <p class="hero-kind">Residential developments</p>
+            <p>Explore sample developments in Lagos, Abuja, Port Harcourt and Ibadan, then book a private inspection.</p>
+            <a class="btn" href="book-an-inspection.html">Book an inspection</a>
+          </div>
+        </div>
+      </section>
+      <section class="search" aria-labelledby="search-h">
+        <div class="wrap">
+          <h2 id="search-h">Find a home</h2>
+          <form action="listings.html" method="get" class="search-form" data-search>
+            <div class="field">
+              <label for="s-city">City</label
+              ><select id="s-city" name="city">
+                <option value="">Anywhere</option>
+                <option>Lagos</option>
+                <option>Abuja</option>
+                <option>Port Harcourt</option>
+                <option>Ibadan</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="s-type">Home type</label
+              ><select id="s-type" name="type">
+                <option value="">Any type</option>
+                <option>Apartment</option>
+                <option>Terrace</option>
+                <option>Semi-detached</option>
+                <option>Detached</option>
+                <option>Bungalow</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="s-price">Sample price</label
+              ><select id="s-price" name="price">
+                <option value="">Any price</option>
+                <option value="under-100">Under ₦100m</option>
+                <option value="100-200">₦100m to ₦200m</option>
+                <option value="over-200">Over ₦200m</option>
+              </select>
+            </div>
+            <button class="btn" type="submit">Search listings</button>
+          </form>
+          <ul class="types">
+            <li>
+              <a href="listings.html?type=Apartment">Apartment<span>3 sample homes</span></a>
+            </li>
+            <li>
+              <a href="listings.html?type=Terrace">Terrace<span>2 sample homes</span></a>
+            </li>
+            <li>
+              <a href="listings.html?type=Semi-detached">Semi-detached<span>2 sample homes</span></a>
+            </li>
+            <li>
+              <a href="listings.html?type=Detached">Detached<span>3 sample homes</span></a>
+            </li>
+            <li>
+              <a href="listings.html?type=Bungalow">Bungalow<span>2 sample homes</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="band" aria-labelledby="dev-h">
+        <div class="wrap">
+          <div class="head-row" data-reveal>
+            <h2 id="dev-h">Four places, each drawn for its own street</h2>
+            <a class="link" href="projects.html">See all projects</a>
+          </div>
+          <div class="devs">
+            <a class="dev" href="projects.html#odo-court" data-reveal="photo"
+              ><div class="dev-photo par">
+                <img
+                  src="odo-court.webp"
+                  alt="White two-storey house with wide corner windows and a timber-clad entrance"
+                  style="object-position: 50% 50%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="1067"
+                />
+              </div>
+              <h3>Odo Court</h3>
+              <p>Lekki Phase 1, Lagos</p>
+              <p class="dev-line">White houses arranged around one shaded court.</p></a
+            ><a class="dev" href="projects.html#palm-yard" data-reveal="photo"
+              ><div class="dev-photo par">
+                <img
+                  src="palm-yard.webp"
+                  alt="Row of blue bungalows with arched porches and royal palms"
+                  style="object-position: 50% 50%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="1068"
+                />
+              </div>
+              <h3>Palm Yard</h3>
+              <p>Bodija, Ibadan</p>
+              <p class="dev-line">Single-storey living under a line of old palms.</p></a
+            ><a class="dev" href="projects.html#ridge-house" data-reveal="photo"
+              ><div class="dev-photo par">
+                <img
+                  src="ridge-house.webp"
+                  alt="Apartment block with terracotta panels against a clear sky"
+                  style="object-position: 50% 45%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2125"
+                />
+              </div>
+              <h3>Ridge House</h3>
+              <p>Katampe Extension, Abuja</p>
+              <p class="dev-line">Apartments that make the most of a hillside.</p></a
+            ><a class="dev" href="projects.html#arch-terrace" data-reveal="photo"
+              ><div class="dev-photo par">
+                <img
+                  src="arches.webp"
+                  alt="Row of cream terrace houses with arched windows and balconies"
+                  style="object-position: 50% 78%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="1906"
+                />
+              </div>
+              <h3>Arch Terrace</h3>
+              <p>New GRA, Port Harcourt</p>
+              <p class="dev-line">A calm, familiar street front with generous arches.</p></a
+            >
+          </div>
+          <p class="small">All developments are fictional.</p>
+        </div>
+      </section>
+      <section class="why" aria-labelledby="why-h">
+        <div class="wrap">
+          <div class="why-photo par" data-reveal="photo">
+            <img
+              src="people-coffee.webp"
+              alt="Smiling woman relaxing on a sofa with a pot of coffee in an Abuja apartment"
+              style="object-position: 50% 80%"
+              loading="lazy"
+              decoding="async"
+              width="1600"
+              height="2400"
+            />
+          </div>
+          <div>
+            <h2 id="why-h" data-reveal>We start with an ordinary Tuesday</h2>
+            <p class="lede" data-reveal>
+              Show homes are built for Saturday viewings. We plan for school runs, power cuts, visiting parents and heavy rain.
+            </p>
+            <dl class="reasons">
+              <div data-reveal>
+                <dt>Air before air conditioning</dt>
+                <dd>Windows on two sides of the main rooms, so a breeze has a way in and a way out.</dd>
+              </div>
+              <div data-reveal>
+                <dt>Ready for the power to go</dt>
+                <dd>Space and wiring for inverters and solar are part of the first drawing.</dd>
+              </div>
+              <div data-reveal>
+                <dt>Rooms for the whole family</dt>
+                <dd>A ground-floor bedroom wherever the plot allows, for parents, guests or a new baby.</dd>
+              </div>
+              <div data-reveal>
+                <dt>Drainage you never notice</dt>
+                <dd>Raised floors and generous drains, sized for July and not for December.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <section class="band areas" aria-labelledby="area-h" data-areas>
+        <div class="wrap">
+          <h2 id="area-h" data-reveal>Five neighbourhoods we like</h2>
+          <div class="area-grid">
+            <ul class="area-list">
+              <li class="on">
+                <h3>
+                  <button type="button" aria-expanded="true" aria-controls="area-0" data-area="0">Lekki<span>Lagos</span></button>
+                </h3>
+                <div class="area-body" id="area-0">
+                  <div>
+                    <p>
+                      A long peninsula of new streets between the lagoon and the Atlantic, with a cable-stayed bridge straight into Ikoyi.
+                    </p>
+                    <p class="small">Good for: young families, and people who like to be near the beach.</p>
+                    <a class="link" href="listings.html?city=Lagos">Sample homes in Lagos</a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <h3>
+                  <button type="button" aria-expanded="false" aria-controls="area-1" data-area="1">Ikoyi<span>Lagos</span></button>
+                </h3>
+                <div class="area-body" id="area-1">
+                  <div>
+                    <p>Older, leafier and close to the business districts, with mature trees and water on nearly every side.</p>
+                    <p class="small">Good for: short commutes and quieter evenings.</p>
+                    <a class="link" href="listings.html?city=Lagos">Sample homes in Lagos</a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <h3>
+                  <button type="button" aria-expanded="false" aria-controls="area-2" data-area="2">
+                    Katampe and Guzape<span>Abuja</span>
+                  </button>
+                </h3>
+                <div class="area-body" id="area-2">
+                  <div>
+                    <p>Hill districts above the city, where plots follow the slope and the views come free.</p>
+                    <p class="small">Good for: space, cooler evenings and wide roads.</p>
+                    <a class="link" href="listings.html?city=Abuja">Sample homes in Abuja</a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <h3>
+                  <button type="button" aria-expanded="false" aria-controls="area-3" data-area="3">
+                    New GRA<span>Port Harcourt</span>
+                  </button>
+                </h3>
+                <div class="area-body" id="area-3">
+                  <div>
+                    <p>
+                      Established residential streets with old gardens, close to schools and some of the best places to eat in the city.
+                    </p>
+                    <p class="small">Good for: families who want a settled street.</p>
+                    <a class="link" href="listings.html?city=Port%20Harcourt">Sample homes in Port Harcourt</a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <h3>
+                  <button type="button" aria-expanded="false" aria-controls="area-4" data-area="4">Bodija<span>Ibadan</span></button>
+                </h3>
+                <div class="area-body" id="area-4">
+                  <div>
+                    <p>A garden suburb near the university, known for its bookshops, its market and its generous plots.</p>
+                    <p class="small">Good for: gardens, students and a slower pace.</p>
+                    <a class="link" href="listings.html?city=Ibadan">Sample homes in Ibadan</a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div class="area-photos">
+              <img
+                src="area-lekki.webp"
+                alt="The Lekki to Ikoyi link bridge against an evening sky"
+                style="object-position: 50% 60%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="2228"
+                class="on"
+              /><img
+                src="area-ikoyi.webp"
+                alt="Aerial view of homes beside the lagoon in Ikoyi, Lagos"
+                style="object-position: 50% 50%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="1200"
+              /><img
+                src="area-abuja.webp"
+                alt="Houses beneath a granite dome near Abuja"
+                style="object-position: 50% 40%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="2133"
+              /><img
+                src="area-ph.webp"
+                alt="Rooftops and trees in Port Harcourt"
+                style="object-position: 50% 80%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="1200"
+              /><img
+                src="area-ibadan.webp"
+                alt="Aerial view of a green roundabout and rooftops in Ibadan"
+                style="object-position: 50% 60%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="1937"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="story" aria-labelledby="story-h">
+        <div class="wrap">
+          <div class="story-wide par" data-reveal="photo">
+            <img
+              src="people-play.webp"
+              alt="Mother and her children playing on a sunlit timber floor"
+              loading="lazy"
+              decoding="async"
+              width="1600"
+              height="1067"
+            />
+          </div>
+          <div class="story-copy">
+            <h2 id="story-h" data-reveal>At Odo Court, the cars stop at the edge</h2>
+            <div class="story-text" data-reveal>
+              <p>
+                Most plots like this one put a wall to the road and a car park behind it. We asked what would happen if the middle belonged
+                to people instead.
+              </p>
+              <p>
+                Every living room now looks onto a planted court, so there is always somebody within sight of the children. Upper windows
+                wrap the corners and pull air across each room from two sides.
+              </p>
+              <a class="link" href="projects.html#odo-court">Read the Odo Court story</a>
+            </div>
+            <div class="story-small par" data-reveal="photo">
+              <img
+                src="odo-villa.webp"
+                alt="White house with tall windows beside a clipped garden"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="2000"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="band" aria-labelledby="home-h">
+        <div class="wrap">
+          <div class="head-row" data-reveal>
+            <h2 id="home-h">Three homes to begin with</h2>
+            <a class="link" href="listings.html">Browse all 12 listings</a>
+          </div>
+          <div class="cards">
+            <article
+              class="card"
+              data-card
+              data-order="2"
+              data-city="Lagos"
+              data-type="Terrace"
+              data-price="148000000"
+              data-beds="3"
+              data-size="190"
+              data-reveal
+            >
+              <div class="card-photo">
+                <img
+                  src="odo-corner.webp"
+                  alt="Three-storey white terrace house with a front balcony"
+                  style="object-position: 50% 70%"
+                  data-morph="true"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2400"
+                /><img
+                  src="living-clay.webp"
+                  alt
+                  style="object-position: 50% 50%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="1067"
+                  class="second"
+                /><span class="tag">Sample listing</span>
+              </div>
+              <h3><a href="home-corner-terrace.html">Corner Terrace</a></h3>
+              <p class="card-place">Terrace in Lekki Phase 1, Lagos</p>
+              <p class="card-price">₦148,000,000 <span>sample price</span></p>
+              <p class="card-meta">3 bed, 3 bath, 190 m²</p>
+            </article>
+            <article
+              class="card"
+              data-card
+              data-order="8"
+              data-city="Abuja"
+              data-type="Detached"
+              data-price="340000000"
+              data-beds="5"
+              data-size="420"
+              data-reveal
+            >
+              <div class="card-photo">
+                <img
+                  src="gable-house.webp"
+                  alt="Grey and brick house with steep gabled roofs behind a low wall"
+                  style="object-position: 50% 40%"
+                  data-morph="true"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2400"
+                /><img
+                  src="living-beam.webp"
+                  alt
+                  style="object-position: 50% 50%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2134"
+                  class="second"
+                /><span class="tag">Sample listing</span>
+              </div>
+              <h3><a href="home-gable-house.html">Gable House</a></h3>
+              <p class="card-place">Detached in Guzape, Abuja</p>
+              <p class="card-price">₦340,000,000 <span>sample price</span></p>
+              <p class="card-meta">5 bed, 6 bath, 420 m²</p>
+            </article>
+            <article
+              class="card"
+              data-card
+              data-order="12"
+              data-city="Lagos"
+              data-type="Apartment"
+              data-price="82000000"
+              data-beds="1"
+              data-size="64"
+              data-reveal
+            >
+              <div class="card-photo">
+                <img
+                  src="ikoyi-block.webp"
+                  alt="Concrete apartment building with recessed balconies"
+                  style="object-position: 50% 75%"
+                  data-morph="true"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2134"
+                /><img
+                  src="living-window.webp"
+                  alt
+                  style="object-position: 50% 50%"
+                  loading="lazy"
+                  decoding="async"
+                  width="1600"
+                  height="2400"
+                  class="second"
+                /><span class="tag">Sample listing</span>
+              </div>
+              <h3><a href="home-balcony-studio.html">Balcony Apartment</a></h3>
+              <p class="card-place">Apartment in Ikoyi, Lagos</p>
+              <p class="card-price">₦82,000,000 <span>sample price</span></p>
+              <p class="card-meta">1 bed, 1 bath, 64 m²</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="guide-teaser" aria-labelledby="guide-h">
+        <div class="wrap">
+          <div class="guide-side">
+            <h2 id="guide-h" data-reveal>Buying your first home, without the guesswork</h2>
+            <p data-reveal>What to ask, which documents to check and when to bring in a lawyer.</p>
+            <a class="btn light" href="buying-guide.html">Read the buying guide</a>
+            <div class="guide-photo par" data-reveal="photo">
+              <img
+                src="people-moving.webp"
+                alt="Couple sitting on a green sofa with moving boxes and a tall plant"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="1067"
+              />
+            </div>
+          </div>
+          <ol class="guide-steps">
+            <li data-reveal>
+              <h3>Set the full budget</h3>
+              <p>The price is only one part. Allow for legal work, survey, registration and moving.</p>
+            </li>
+            <li data-reveal>
+              <h3>Inspect more than once</h3>
+              <p>Go in daylight, then go back when it rains or when the traffic is at its worst.</p>
+            </li>
+            <li data-reveal>
+              <h3>Have the title checked</h3>
+              <p>Ask a property lawyer to search the land registry before you pay for anything.</p>
+            </li>
+            <li data-reveal>
+              <h3>Agree every payment in writing</h3>
+              <p>Know what each payment is for, and what happens if a date is missed.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="band quotes" aria-labelledby="quote-h">
+        <div class="wrap">
+          <div class="head-row">
+            <h2 id="quote-h">What a buyer might say</h2>
+            <p class="notice">Sample testimonials, written for this demo. The people pictured are models.</p>
+          </div>
+          <div class="quote-track" tabindex="0" role="region" aria-label="Sample testimonials">
+            <figure>
+              <img
+                src="quote-seated.webp"
+                alt="Smiling woman in a navy dress and headwrap seated in an armchair"
+                style="object-position: 50% 20%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="2354"
+              />
+              <div>
+                <blockquote>
+                  <p>My mother chose the ground-floor room before I had finished parking. After that there was nothing left to discuss.</p>
+                </blockquote>
+                <figcaption>Sample buyer, Palm Yard<span>Sample testimonial</span></figcaption>
+              </div>
+            </figure>
+            <figure>
+              <img
+                src="quote-cap.webp"
+                alt="Man in a pale kaftan and embroidered cap sitting on a sofa"
+                style="object-position: 50% 25%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="2344"
+              />
+              <div>
+                <blockquote><p>We visited twice, once in heavy rain. Nobody tried to talk us out of the second visit.</p></blockquote>
+                <figcaption>Sample buyer, Arch Terrace<span>Sample testimonial</span></figcaption>
+              </div>
+            </figure>
+            <figure>
+              <img
+                src="quote-reading.webp"
+                alt="Woman with natural hair reading on a white sofa"
+                style="object-position: 50% 30%"
+                loading="lazy"
+                decoding="async"
+                width="1600"
+                height="1067"
+              />
+              <div>
+                <blockquote><p>I work from the desk by the window and close the door at six. That was the whole brief.</p></blockquote>
+                <figcaption>Sample buyer, Ikoyi<span>Sample testimonial</span></figcaption>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="inspect-band">
+        <div class="wrap">
+          <div class="inspect-copy">
+            <h2>Come and stand in the living room.</h2>
+            <p>Choose a sample home, a day that suits you and a time. It takes about two minutes.</p>
+            <p class="actions">
+              <a class="btn light" href="book-an-inspection.html">Book an inspection</a
+              ><a class="link" href="contact.html">Ask a question first</a>
+            </p>
+            <p class="small">This is a demo. No inspection will be arranged and no details are sent.</p>
+          </div>
+          <div class="inspect-photo par" data-reveal="photo">
+            <img
+              src="people-keys.webp"
+              alt="Smiling woman holding up a set of house keys"
+              style="object-position: 50% 50%"
+              loading="lazy"
+              decoding="async"
+              width="1600"
+              height="1200"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p class="foot-demo">Demo concept by Em &amp; A Studios — sample property listings, not for sale</p>
+        <div class="foot-top">
+          <nav aria-label="Footer">
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="listings.html">Listings</a></li>
+              <li><a href="buying-guide.html">Buying guide</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="book-an-inspection.html">Book an inspection</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Listings by city">
+            <h2>Sample listings</h2>
+            <ul>
+              <li><a href="listings.html?city=Lagos">Lagos</a></li>
+              <li><a href="listings.html?city=Abuja">Abuja</a></li>
+              <li><a href="listings.html?city=Port%20Harcourt">Port Harcourt</a></li>
+              <li><a href="listings.html?city=Ibadan">Ibadan</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Contact</h2>
+            <address>00 Sample Crescent, Lekki Phase 1, Lagos<br />hello@habitat.example<br />+234 000 000 0000</address>
+            <p class="small">Placeholder details</p>
+          </div>
+        </div>
+        <p class="foot-word" aria-hidden="true">Habitat</p>
+        <p class="foot-note">
+          Habitat is not a real company. Developments, homes, addresses, prices, testimonials and company details are placeholders, and
+          nothing here is an offer or investment advice. Photography from Unsplash and Pexels. The people and buildings pictured have no
+          connection to this concept.
+        </p>
+      </div>
+    </footer>
+    <div class="chat" data-chat>
+      <section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden>
+        <div class="chat-head">
+          <div>
+            <h2 id="chat-h">Ask Habitat</h2>
+            <p>Demo, sample answers only</p>
+          </div>
+          <button type="button" class="chat-reset" data-chat-reset>Start again</button
+          ><button type="button" class="chat-x" aria-label="Close chat" data-chat-close>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+          </button>
+        </div>
+        <div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div>
+        <div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div>
+        <form data-chat-form>
+          <label class="sr" for="chat-q">Ask about a home, a price or buying</label
+          ><input id="chat-q" type="text" maxlength="200" placeholder="3 bedrooms in Lagos" autocomplete="off" /><button
+            type="submit"
+            aria-label="Send"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+          </button>
+        </form>
+      </section>
+      <button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"></path></svg><span>Ask a question</span></button
+      ><template data-chat-parts
+        ><a
+          class="chat-home"
+          href="home-courtyard-duplex.html"
+          data-home='{"id":"courtyard-duplex","title":"Courtyard Duplex","area":"Lekki Phase 1","city":"Lagos","type":"Detached","price":285000000,"beds":4,"baths":5,"size":340,"parking":3,"stage":"completed","summary":"A detached duplex with corner windows over the shared court.","features":["All bedrooms en suite","Corner windows on two sides","Separate family lounge upstairs","Fitted kitchen with a dry store","Staff room with its own entrance","Inverter-ready wiring"]}'
+          ><img src="odo-court.webp" alt style="object-position: 50% 50%" loading="lazy" decoding="async" width="200" height="133" /><span
+            ><strong>Courtyard Duplex</strong><span>Lekki Phase 1, Lagos</span><span>Sample: 4 bed, ₦285,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=courtyard-duplex" data-link="book:courtyard-duplex">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-corner-terrace.html"
+          data-home='{"id":"corner-terrace","title":"Corner Terrace","area":"Lekki Phase 1","city":"Lagos","type":"Terrace","price":148000000,"beds":3,"baths":3,"size":190,"parking":2,"stage":"completed","summary":"An end-of-row terrace with light from three sides.","features":["Windows on three sides","First-floor front balcony","Guest room on the ground floor","Fitted wardrobes","Two parking spaces"]}'
+          ><img src="odo-corner.webp" alt style="object-position: 50% 70%" loading="lazy" decoding="async" width="200" height="300" /><span
+            ><strong>Corner Terrace</strong><span>Lekki Phase 1, Lagos</span><span>Sample: 3 bed, ₦148,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=corner-terrace" data-link="book:corner-terrace">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-twin-house.html"
+          data-home='{"id":"twin-house","title":"Twin House","area":"Lekki Phase 1","city":"Lagos","type":"Semi-detached","price":196000000,"beds":4,"baths":4,"size":245,"parking":2,"stage":"off-plan","summary":"One half of a mirrored pair with sloping ceilings upstairs.","features":["Sloping ceilings on the top floor","Kitchen island with seating","Side garden","Laundry room","Provision for solar panels"]}'
+          ><img src="odo-twin.webp" alt style="object-position: 50% 60%" loading="lazy" decoding="async" width="200" height="120" /><span
+            ><strong>Twin House</strong><span>Lekki Phase 1, Lagos</span><span>Sample: 4 bed, ₦196,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=twin-house" data-link="book:twin-house">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-palm-bungalow.html"
+          data-home='{"id":"palm-bungalow","title":"Palm Bungalow","area":"Bodija","city":"Ibadan","type":"Bungalow","price":72000000,"beds":3,"baths":3,"size":165,"parking":2,"stage":"completed","summary":"Three bedrooms on one level behind an arched porch.","features":["No internal steps","Deep arched porch","Cross-ventilated living room","Enclosed kitchen garden","Guest toilet"]}'
+          ><img src="palm-yard.webp" alt style="object-position: 50% 50%" loading="lazy" decoding="async" width="200" height="134" /><span
+            ><strong>Palm Bungalow</strong><span>Bodija, Ibadan</span><span>Sample: 3 bed, ₦72,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=palm-bungalow" data-link="book:palm-bungalow">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-garden-bungalow.html"
+          data-home='{"id":"garden-bungalow","title":"Garden Bungalow","area":"Bodija","city":"Ibadan","type":"Bungalow","price":48000000,"beds":2,"baths":2,"size":110,"parking":1,"stage":"completed","summary":"A compact two-bedroom home with space to extend.","features":["Planned for a later extension","Breakfast bar","Garden on three sides","Water storage in place"]}'
+          ><img
+            src="palm-bungalow.webp"
+            alt
+            style="object-position: 50% 85%"
+            loading="lazy"
+            decoding="async"
+            width="200"
+            height="133"
+          /><span><strong>Garden Bungalow</strong><span>Bodija, Ibadan</span><span>Sample: 2 bed, ₦48,000,000</span></span></a
+        ><a href="book-an-inspection.html?home=garden-bungalow" data-link="book:garden-bungalow">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-ridge-apartment.html"
+          data-home='{"id":"ridge-apartment","title":"Ridge Apartment","area":"Katampe Extension","city":"Abuja","type":"Apartment","price":94000000,"beds":2,"baths":2,"size":118,"parking":1,"stage":"under construction","summary":"A two-bedroom apartment facing the long view.","features":["Lift access","Full-width balcony","Built-in work table","Covered parking space","Backup power to shared areas"]}'
+          ><img src="ridge-house.webp" alt style="object-position: 50% 45%" loading="lazy" decoding="async" width="200" height="266" /><span
+            ><strong>Ridge Apartment</strong><span>Katampe Extension, Abuja</span><span>Sample: 2 bed, ₦94,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=ridge-apartment" data-link="book:ridge-apartment">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-ridge-corner.html"
+          data-home='{"id":"ridge-corner","title":"Ridge Corner","area":"Katampe Extension","city":"Abuja","type":"Apartment","price":152000000,"beds":3,"baths":3,"size":176,"parking":2,"stage":"under construction","summary":"A corner apartment with a double-height living room.","features":["Double-height living room","Two balconies","Main bedroom with dressing area","Lift access","Two covered parking spaces"]}'
+          ><img
+            src="ridge-corner.webp"
+            alt
+            style="object-position: 50% 50%"
+            loading="lazy"
+            decoding="async"
+            width="200"
+            height="267"
+          /><span><strong>Ridge Corner</strong><span>Katampe Extension, Abuja</span><span>Sample: 3 bed, ₦152,000,000</span></span></a
+        ><a href="book-an-inspection.html?home=ridge-corner" data-link="book:ridge-corner">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-gable-house.html"
+          data-home='{"id":"gable-house","title":"Gable House","area":"Guzape","city":"Abuja","type":"Detached","price":340000000,"beds":5,"baths":6,"size":420,"parking":4,"stage":"completed","summary":"A five-bedroom family house with steep brick gables.","features":["Five en suite bedrooms","Attic study under the main gable","Two living rooms","Dining room opening to a terrace","Separate staff quarters","Parking for four cars"]}'
+          ><img src="gable-house.webp" alt style="object-position: 50% 40%" loading="lazy" decoding="async" width="200" height="300" /><span
+            ><strong>Gable House</strong><span>Guzape, Abuja</span><span>Sample: 5 bed, ₦340,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=gable-house" data-link="book:gable-house">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-arched-terrace.html"
+          data-home='{"id":"arched-terrace","title":"Arched Terrace","area":"New GRA","city":"Port Harcourt","type":"Terrace","price":128000000,"beds":4,"baths":4,"size":230,"parking":2,"stage":"completed","summary":"A four-bedroom terrace raised above the road.","features":["Raised ground floor","Covered front entrance","Two balconies","Arched sitting-room window","Shared pool yard"]}'
+          ><img src="arches.webp" alt style="object-position: 50% 78%" loading="lazy" decoding="async" width="200" height="238" /><span
+            ><strong>Arched Terrace</strong><span>New GRA, Port Harcourt</span><span>Sample: 4 bed, ₦128,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=arched-terrace" data-link="book:arched-terrace">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-pool-house.html"
+          data-home='{"id":"pool-house","title":"Pool House","area":"New GRA","city":"Port Harcourt","type":"Detached","price":175000000,"beds":4,"baths":4,"size":290,"parking":3,"stage":"off-plan","summary":"A detached home beside the walled pool yard.","features":["Direct gate to the pool yard","Stone-faced entrance","Ground-floor guest suite","Large utility room","Three parking spaces"]}'
+          ><img src="pool.webp" alt style="object-position: 50% 75%" loading="lazy" decoding="async" width="200" height="267" /><span
+            ><strong>Pool House</strong><span>New GRA, Port Harcourt</span><span>Sample: 4 bed, ₦175,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=pool-house" data-link="book:pool-house">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-roofline-maisonette.html"
+          data-home='{"id":"roofline-maisonette","title":"Roofline Maisonette","area":"Ikoyi","city":"Lagos","type":"Semi-detached","price":260000000,"beds":3,"baths":4,"size":215,"parking":2,"stage":"completed","summary":"Two floors beneath a deep, timber-lined roof.","features":["Timber-lined roof overhang","Wraparound upper balcony","Library wall","All bedrooms en suite","Secure bicycle store"]}'
+          ><img src="ikoyi-roof.webp" alt style="object-position: 50% 50%" loading="lazy" decoding="async" width="200" height="250" /><span
+            ><strong>Roofline Maisonette</strong><span>Ikoyi, Lagos</span><span>Sample: 3 bed, ₦260,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=roofline-maisonette" data-link="book:roofline-maisonette">Book an inspection</a
+        ><a
+          class="chat-home"
+          href="home-balcony-studio.html"
+          data-home='{"id":"balcony-studio","title":"Balcony Apartment","area":"Ikoyi","city":"Lagos","type":"Apartment","price":82000000,"beds":1,"baths":1,"size":64,"parking":1,"stage":"completed","summary":"A one-bedroom apartment with a proper place to work.","features":["Recessed balcony","Built-in desk by the window","Full-height wardrobes","Lift access"]}'
+          ><img src="ikoyi-block.webp" alt style="object-position: 50% 75%" loading="lazy" decoding="async" width="200" height="267" /><span
+            ><strong>Balcony Apartment</strong><span>Ikoyi, Lagos</span><span>Sample: 1 bed, ₦82,000,000</span></span
+          ></a
+        ><a href="book-an-inspection.html?home=balcony-studio" data-link="book:balcony-studio">Book an inspection</a
+        ><a href="listings.html" data-link="listings">All sample listings</a
+        ><a href="projects.html" data-link="projects">See the projects</a><a href="buying-guide.html" data-link="guide">Buying guide</a
+        ><a href="buying-guide.html#planner" data-link="planner">Cost planner</a
+        ><a href="buying-guide.html#documents" data-link="documents">Documents explained</a
+        ><a href="buying-guide.html#checklist" data-link="checklist">Inspection checklist</a
+        ><a href="book-an-inspection.html" data-link="book">Book an inspection</a><a href="contact.html" data-link="contact">Contact page</a
+        ><a href="about.html" data-link="about">About Habitat</a></template
+      >
+    </div>
+  </body>
+</html>
